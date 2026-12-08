@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sembako Barokah - Berbagi Keberkahan Mudah</title>
+<meta name="description" content="Paket sembako hemat, hampers keluarga, dan donasi dengan kartu ucapan custom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">Gratis kartu ucapan custom dan kemasan khusus donasi atau hampers keluarga di setiap pembelian</div>
+
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">Sembako Barokah<small>BERBAGI KEBERKAHAN MUDAH</small></a>
+  <nav class="menu" id="menu" aria-label="Menu utama">
+   <a href="#katalog">Katalog</a>
+   <a href="#layanan">Kenapa kami</a>
+   <a href="#pesanan">Pesanan</a>
+   <a href="#cara">Cara pesan</a>
+  </nav>
+  <div class="nav-r">
+   <button class="cartbtn" id="cartBtn" aria-label="Lihat pesanan">🛒<span class="badge" id="badge">0</span></button>
+   <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+   </button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div class="hero-text">
+   <h1>Kirim paket sembako dan donasi kasih sayang untuk keluarga dan sesama</h1>
+   <p>Pesan paket sembako hemat dan berkualitas, lengkap dengan kartu ucapan custom, kemasan dus atau hampers yang rapi, dan layanan kirim langsung ke alamat orang tua, sanak keluarga, atau panti asuhan.</p>
+   <div class="btns">
+    <a class="btn" href="#katalog">Lihat paket sembako</a>
+    <a class="btn alt" id="waKonsul" href="#" target="_blank" rel="noopener">Konsultasi custom via WA</a>
+   </div>
+   <ul class="facts">
+    <li>Mulai <b id="minHarga">Rp 139.200</b> per paket</li>
+    <li>Gratis kartu ucapan custom di setiap pesanan</li>
+    <li>Bisa dikirim ke alamat keluarga atau panti asuhan</li>
+   </ul>
+  </div>
+  <div class="hero-art">
+   <div class="box"><img src="images/paket-1.jpg" alt="Contoh isi paket sembako Sembako Barokah"></div>
+   <div class="kartu" aria-hidden="true">Semoga berkah dan sehat selalu ya, Ibu di rumah.<span>dari anakmu</span></div>
+  </div>
+ </div>
+</div>
+
+<section id="katalog">
+ <div class="wrap">
+  <div class="head"><h2>Paket sembako pilihan keberkahan</h2><p>Dikemas higienis. Cocok untuk donasi, sedekah, bingkisan panti asuhan, atau kebutuhan bulanan keluarga.</p></div>
+  <div class="grid" id="katalogGrid"></div>
+ </div>
+</section>
+
+<section class="service" id="layanan">
+ <div class="wrap">
+  <div>
+   <h2>Kenapa memilih kami?</h2>
+   <p>Belanja sembako untuk keluarga, hadiah, atau donasi jadi lebih tenang: paketnya rapi, isinya bisa disesuaikan, dan pengirimannya jelas.</p>
+  </div>
+  <ul>
+   <li><span class="ico">✨</span><div><b>Kualitas terjamin dan rapi.</b>Beras, minyak, gula, dan bahan pokok pilihan dengan masa kedaluwarsa panjang, dikemas dalam dus atau parcel yang pantas dijadikan hadiah.</div></li>
+   <li><span class="ico">🎁</span><div><b>Bisa custom isi dan kartu ucapan.</b>Sesuaikan paket dengan budget dan acara. Gratis kartu ucapan personal untuk keluarga atau stiker logo khusus untuk kegiatan donasi/CSR.</div></li>
+   <li><span class="ico">🚚</span><div><b>Pengiriman fleksibel dan transparan.</b>Bisa kirim satuan ke alamat kerabat maupun pengiriman massal ke panti asuhan, yayasan, atau titik lokasi bencana, lengkap dengan dokumentasi serah terima.</div></li>
+  </ul>
+ </div>
+</section>
+
+<section id="pesanan">
+ <div class="wrap">
+  <div class="head"><h2>Simulasi dan pesanan Anda</h2><p>Atur jumlah paket, pilih kemasan, tulis ucapan, lalu kirim pesanan lewat WhatsApp.</p></div>
+  <div class="order">
+   <div>
+    <h3>Paket dipilih</h3>
+    <div id="cartList"></div>
+   </div>
+   <div>
+    <div class="field">
+     <label for="kemasan">Jenis kemasan</label>
+     <select id="kemasan"></select>
+    </div>
+    <div class="field">
+     <label for="ucapan">Pesan doa atau ucapan</label>
+     <textarea id="ucapan" placeholder="Contoh: Semoga berkah dan sehat selalu ya, Ibu di rumah."></textarea>
+     <p class="mut" style="margin-top:6px">Kartu ucapan dicetak otomatis saat Anda memesan lewat WhatsApp.</p>
+    </div>
+    <div class="field">
+     <label for="alamat">Alamat pengiriman</label>
+     <textarea id="alamat" placeholder="Nama penerima, alamat lengkap, nomor HP"></textarea>
+    </div>
+    <div class="sum" id="sum"></div>
+    <button class="btn" id="kirim" style="width:100%">Kirim pesanan via WhatsApp</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="cara">
+ <div class="wrap">
+  <div class="head"><h2>Cara pesan</h2><p>Tiga langkah, tanpa daftar akun.</p></div>
+  <div class="steps">
+   <div class="step"><b>1</b><h3>Pilih paket</h3><p class="mut">Tambahkan paket sembako ke keranjang.</p></div>
+   <div class="step"><b>2</b><h3>Isi kartu ucapan</h3><p class="mut">Tulis doa dan alamat tujuan pengiriman.</p></div>
+   <div class="step"><b>3</b><h3>Kami antar</h3><p class="mut">Pesanan dikonfirmasi lewat WhatsApp, lalu diantar dengan amanah.</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <h4>Sembako Barokah</h4>
+   <p>Platform penyedia paket sembako hemat, hampers keluarga, dan penyaluran donasi amanah.</p>
+  </div>
+  <div>
+   <h4>Navigasi</h4>
+   <a href="#top">Beranda</a><a href="#katalog">Katalog paket</a><a href="#layanan">Kenapa memilih kami</a><a href="#pesanan">Simulasi harga</a>
+  </div>
+  <div>
+   <h4>Kontak</h4>
+   <p>Senin sampai Minggu, 08.00 sampai 20.00 WIB</p>
+   <p id="ftTel"></p>
+   <p id="ftMail"></p>
+  </div>
+ </div>
+ <div class="wrap"><p class="cp">© 2026 Sembako Barokah. Semua hak dilindungi.</p></div>
+</footer>
+
+<dialog id="dlg">
+ <h3 id="dlgTitle"></h3>
+ <ol id="dlgList"></ol>
+ <div class="btns"><button class="btn" id="dlgAdd">Tambah ke keranjang</button><button class="btn alt" id="dlgClose">Tutup</button></div>
+</dialog>
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat via WhatsApp" title="Chat via WhatsApp">
+ <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
